@@ -40,4 +40,4 @@
 
 > 点击访问 [v.8o.nz](https://v.8o.nz)
 >
-> 项目地址：[GitHub仓库](https://github.com/nagisa-win/web-router)
+> 项目地址：[GitHub仓库](https://github.com/dev-nagisa/web-router)
